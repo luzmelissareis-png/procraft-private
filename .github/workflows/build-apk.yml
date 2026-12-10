@@ -3283,6 +3283,86 @@ jobs:
           pALPrSobvqLT59crRHr3g6xsWBI/c9slDs37s/JkHsxjTBb3u4ocDrkt6CoT99vlN+fSU4Tbvm0k
           tjV+aCR2Nf1/z79t9u6LAAA=
           EOF
+          # 13: the end of a stroke puts back to clear only what the stroke reached (it cleared the whole canvas-sized texture)
+          tr -d '\r' <<'EOF' | base64 -d | gunzip >"$d/13-stroke-end-clears-only-what-it-reached.patch"
+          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
+          2N/v/BeKddu5/zEAAA==
+          EOF
           tr -d '\r' <<'EOF' | (cd "$d" && sha256sum -c)
           0f5fdd481f886c3367ee5094f76cbb1648f2631f10ec2f0e4e6c60e860a7a7e4  1-memory-fix-and-photo-import.patch
           08c8a9557c1f25f96bbc55458ccdbbead1385bed787978528ae2124589bf518e  2-side-by-side-install.patch
@@ -3296,6 +3376,7 @@ jobs:
           1a523ce96a81df98b7ad76bfe2012718f6f5b423e03cd74ed9569a72673bebd0  10-clone-with-any-brush.patch
           1751f7d1d161ba74ff4e161aae22a2ce33eff52af1dd6dd6ab1ea53e27201567  11-wider-jitter.patch
           933822457550b1bdc70c3e1575ba582b8a627d8ed674cacbe41bab56c79eedf9  12-pocket-pictures.patch
+          d2b1c3df7aab2cb9c3c5436cd0208f5c535cf97d2c14effdc60b9e65a594b45a  13-stroke-end-clears-only-what-it-reached.patch
           EOF
           for p in $(ls "$d"/*.patch | sort -V); do
             echo "== $p"
