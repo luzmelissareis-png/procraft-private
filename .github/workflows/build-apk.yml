@@ -3655,6 +3655,68 @@ jobs:
           3oumsN334ZRLflTgh333wVOOZPyZHxxR9UsU3LZ4zvUn4NiehiRHnc/LVjY3V4iUBrCqG8olQX4u
           G/nKeDaaKZddPts4u7esxZfAabdAjgiT6hTI4bjIQaraDnjMCyjc+7/KlY5uDe4AAA==
           EOF
+          # 15: the app opens the artwork again where the system ended it behind other apps, and the log tells how
+          tr -d '\r' <<'EOF' | base64 -d | gunzip >"$d/15-return-to-the-painting.patch"
+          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
+          EOF
           tr -d '\r' <<'EOF' | (cd "$d" && sha256sum -c)
           0f5fdd481f886c3367ee5094f76cbb1648f2631f10ec2f0e4e6c60e860a7a7e4  1-memory-fix-and-photo-import.patch
           08c8a9557c1f25f96bbc55458ccdbbead1385bed787978528ae2124589bf518e  2-side-by-side-install.patch
@@ -3670,6 +3732,7 @@ jobs:
           933822457550b1bdc70c3e1575ba582b8a627d8ed674cacbe41bab56c79eedf9  12-pocket-pictures.patch
           d2b1c3df7aab2cb9c3c5436cd0208f5c535cf97d2c14effdc60b9e65a594b45a  13-stroke-end-clears-only-what-it-reached.patch
           cf405e8f14ef71e6a98fe58cea3b36ba8a9b6e8b1867b4a98bc22302b8676cf7  14-phone-fixes-and-frame-times.patch
+          95094c3685c1ebfcf460b03d97b06c18649250f5d5fa612ea7af0ed569c30baa  15-return-to-the-painting.patch
           EOF
           for p in $(ls "$d"/*.patch | sort -V); do
             echo "== $p"
